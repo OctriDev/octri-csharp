@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net8.0</TargetFrameworks>
+    <!-- .NET 8 is past its support date but still widely deployed. -->
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <PackageId>Octri.AspNetCore</PackageId>
+    <RootNamespace>Octri.AspNetCore</RootNamespace>
+    <IsAotCompatible>true</IsAotCompatible>
+    <Description>ASP.NET Core middleware for Octri monitoring. Times every request, reports unhandled exceptions, and joins both to the trace the caller started.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="../Octri/Octri.csproj" />
+    <None Include="../../README.md" Pack="true" PackagePath="/" Visible="false" />
+  </ItemGroup>
+</Project>

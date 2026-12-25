@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <Compile Include="../Octri.Tests/Receiver.cs" LinkBase="Shared" />
+    <ProjectReference Include="../../src/Octri.AspNetCore/Octri.AspNetCore.csproj" />
+  </ItemGroup>
+</Project>

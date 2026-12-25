@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Octri/Octri.csproj" />
+    <Project Path="src/Octri.AspNetCore/Octri.AspNetCore.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Octri.Tests/Octri.Tests.csproj" />
+    <Project Path="tests/Octri.NetStandard.Tests/Octri.NetStandard.Tests.csproj" />
+    <Project Path="tests/Octri.AspNetCore.Tests/Octri.AspNetCore.Tests.csproj" />
+  </Folder>
+</Solution>
